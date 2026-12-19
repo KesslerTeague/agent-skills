@@ -49,11 +49,12 @@ Any skill placed in `.agents/skills/` is available automatically in Antigravity 
 
 Symlink (or copy) `.agents/skills/<skill-name>` into the target harness's skills directory (for example, `~/.claude/skills/`, `~/.cursor/skills/`, or `~/.agents/skills/`).
 
-## Connecting to GitHub
+## GitHub Repository
 
-After creating an empty repository on GitHub (do **not** initialize with a README or `.gitignore`), run:
+Connected to `https://github.com/KesslerTeague/agent-skills` (`origin/main`). After adding or editing a skill:
 
 ```powershell
-git remote add origin https://github.com/<your-username>/agent-skills.git
-git push -u origin main
+git add .
+git commit -m "Add <skill-name> skill"
+git push
 ```

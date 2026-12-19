@@ -2,6 +2,12 @@
 
 This repository is a portable library of Agent Skills used across **Antigravity**, **Freebuff**, and other compatible agent harnesses.
 
+## Project Setup & Workflow
+- **GitHub remote:** `https://github.com/KesslerTeague/agent-skills` (private, default branch `main`).
+- **Antigravity wiring:** `~/.gemini/config/skills.json` points directly to this repo's `.agents/skills/` directory, so any skill created or edited here is immediately live across all Antigravity workspaces without copying files.
+- **Freebuff usage:** Skills in `.agents/skills/<skill-name>/SKILL.md` can be imported from GitHub or uploaded in Freebuff **Settings → Skills**, and invoked via `/<skill-name>` or conversational matching.
+- **Git workflow:** After creating or updating a skill, offer to commit and push changes to `origin/main` so they stay synced for Freebuff and other machines.
+
 When creating or editing a skill in this repository, follow these rules:
 
 ## 1. Directory & Naming Conventions
