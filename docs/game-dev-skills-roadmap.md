@@ -14,7 +14,9 @@ A portable, engine-agnostic suite of Agent Skills for a **solo developer making 
   - `docs/game/brief.md` — Mode, player count, core loop, verbs, pillars, social/chaos hooks, vertical slice, and v1 cut list (`game-design`)
   - `docs/game/architecture.md` — Game loop, state machine, module boundaries, events, configs, saves, and multiplayer sync/authority (`game-architecture`)
   - `docs/game/polish.md` — Verb feel matrix, tuning targets, localized vs. shared multiplayer feedback, and comfort toggles (`game-feel`)
-  - `docs/game/balance.md` — Formulas, progression/difficulty curves, player-count scaling, and economy/RNG tables (`game-balance`, planned)
+  - `docs/game/balance.md` — Formulas, progression/difficulty curves, player-count scaling, and economy/RNG tables (`game-balance`)
+  - `docs/game/levels.md` — Spatial metrics, pacing beat charts, ASCII blockouts, greybox test criteria, and co-op social geometry (`game-level-design`)
+  - `docs/game/ui.md` — Screen flows, 3-tier HUD hierarchy, focus rules, accessibility, and fast multiplayer lobbies (`game-ui-ux`)
   - `docs/game/audio-spec.md` — Prioritized SFX/music matrix, dynamic states, and spatial/comedic sound cues (`game-audio`, planned)
 
 ---
@@ -40,24 +42,24 @@ Covers the core loop of taking an idea from a raw pitch to a clean, responsive, 
 
 ---
 
-## Phase 2 — Depth & Content *(Planned)*
+## Phase 2 — Depth & Content *(Completed)*
 
 Expands prototypes that have legs with real math, purposeful spaces, and clean player-facing UI.
 
-- [ ] **`game-balance`** — *Math, Progression & Economy* (`docs/game/balance.md`)
+- [x] **`game-balance`** — *Math, Progression & Economy* (`docs/game/balance.md`)
   - Designs combat formulas, XP/difficulty curves, economy sinks/faucets, and loot/RNG tables.
-  - **Friend-slop coverage:** Scaling quotas, enemy pressure, and chaos curves cleanly across player counts (1–4+ players), plus guarding against runaway snowballing or accidental grief loops.
-  - **Planned extras:** Cross-platform Python helper in `scripts/` (Monte Carlo / TTK / curve & player-scaling simulator) so numbers are verified instead of eyeballed.
+  - **Friend-slop coverage:** Scaling quotas, enemy pressure, and chaos curves cleanly across player counts (1–4+ players), plus guarding against runaway snowballing, debt spirals, or accidental grief loops.
+  - **Files:** [SKILL.md](../.agents/skills/game-balance/SKILL.md), [balance-patterns.md](../.agents/skills/game-balance/references/balance-patterns.md), [balance_sim.py](../.agents/skills/game-balance/scripts/balance_sim.py)
 
-- [ ] **`game-level-design`** — *Pacing, Flow & Encounters*
-  - Structures levels and arenas using teach-test-twist onboarding, sightlines, greybox-first iteration, and procedural/wave pacing rules.
-  - **Friend-slop coverage:** Shared-space bottlenecks, "split the party" temptation loops, co-op sightlines so teammates can witness each other's disasters, and fast-reset arena layouts.
-  - **Planned extras:** `references/` pacing beats, greybox validation checklist, and multiplayer arena layout patterns.
+- [x] **`game-level-design`** — *Pacing, Flow & Encounters* (`docs/game/levels.md`)
+  - Structures levels and arenas using locked spatial metrics, teach-test-twist onboarding, sightlines, greybox-first iteration, and procedural/wave pacing rules.
+  - **Friend-slop coverage:** Shared-space bottlenecks, "split the party" temptation loops, cross-room sightlines so teammates can witness each other's disasters, risky shortcuts, and fast-reset arena layouts.
+  - **Files:** [SKILL.md](../.agents/skills/game-level-design/SKILL.md), [level-patterns.md](../.agents/skills/game-level-design/references/level-patterns.md)
 
-- [ ] **`game-ui-ux`** — *Readable HUDs & Smooth Menus*
-  - Covers HUD hierarchy, diegetic feedback, keyboard/gamepad focus navigation, pause/settings flows, and basic accessibility (contrast, remapping, UI scaling).
-  - **Friend-slop coverage:** Ultra-fast room-code lobby UI (create/join/ready-up/rematch in seconds), non-blocking pause overlays, readable teammate indicators/pings, and concise end-of-round comedic stat screens.
-  - **Planned extras:** `references/` HUD clutter audit and lobby/input-navigation checklist.
+- [x] **`game-ui-ux`** — *Readable HUDs & Smooth Menus* (`docs/game/ui.md`)
+  - Covers HUD hierarchy, diegetic feedback, zero-dead-end keyboard/mouse/gamepad focus navigation, pause/settings flows, and practical solo-dev accessibility synced with `docs/game/polish.md`.
+  - **Friend-slop coverage:** Ultra-fast <60s room-code lobby UI (create/join/copy/ready-up/rematch), non-blocking local pause overlays, readable teammate indicators/pings, and comedic end-of-round awards + 1-click rematch.
+  - **Files:** [SKILL.md](../.agents/skills/game-ui-ux/SKILL.md), [ui-checklists.md](../.agents/skills/game-ui-ux/references/ui-checklists.md)
 
 ---
 
@@ -82,10 +84,11 @@ Turns fun prototypes into memorable, shareable builds you actually finish and pl
 
 ---
 
-## Phase 4 — Optional Engine Adapters *(Planned)*
+## Phase 4 — Optional Engine Adapters *(In Progress)*
 
 Thin companion skills added as needed when building in a specific engine—mapping the core `game-*` suite onto native engine idioms without duplicating core design principles:
 
-- [ ] **`godot-dev`** — Node/Scene composition, Signals, custom `Resource` data tables, physics ticks, and Godot multiplayer (`MultiplayerSpawner` / `MultiplayerSynchronizer` / RPCs).
+- [x] **`godot-dev`** — Godot 4 adapter (GDScript-first + C# interop notes): Scene/Node composition, "Call down, Signal up", custom `Resource` (`.tres`) data tables, physics ticks, `InputMap`, `Control` UI/focus & pause modes, and host-authoritative Godot 4 multiplayer (`ENetMultiplayerPeer` / `WebSocketMultiplayerPeer`, `MultiplayerSpawner`, `MultiplayerSynchronizer`, `@rpc`).
+  - **Files:** [SKILL.md](../.agents/skills/godot-dev/SKILL.md), [godot-patterns.md](../.agents/skills/godot-dev/references/godot-patterns.md)
 - [ ] **`unity-dev`** — Prefabs, `ScriptableObject` data architecture, C# events, Input System, and Netcode / relay integration.
 - [ ] **`unreal-dev`** — Actor/Component boundaries, Blueprint vs. C++ split, Enhanced Input, and Replication / Listen-Server patterns.
