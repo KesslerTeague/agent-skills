@@ -1,0 +1,13 @@
+id,category,priority,event_trigger,bus,spatial_mode,attenuation_range,variations,pitch_jitter,cooldown_ms,max_voices,duck_music_db,source_method,license_status,notes
+sfx_verb_primary,SFX,P0,OnPrimaryAction,SFX,Local,0,3,0.92-1.08,50,3,0,Synth (JSFXR),Original/Self,Crisp transient <5ms; immediate local confirm
+sfx_grab_pickup,SFX,P0,OnItemGrabbed,SFX,Spatial,12m,2,0.95-1.05,80,3,0,DIY Foley,Original/Self,Short tactile pop/clack on attach
+sfx_prop_impact,SFX,P1,OnPropImpact,SFX,Spatial,18m,4,0.85-1.15,90,4,0,CC0 Pack,CC0 (Log URL),Gate by min_impact_vel; scale volume by impulse
+sfx_hazard_telegraph,SFX,P0,OnHazardWarn,SFX,Spatial,25m,1,0.98-1.02,250,2,-4,Synth,Original/Self,Rising pitch cue readable across the room
+sfx_ragdoll_launch,SFX,P0,OnRagdollLaunched,SFX,Spatial,22m,3,0.88-1.12,150,3,-3,DIY Foley + Synth,Original/Self,Comedic whoosh + thud; cap voices in pileups
+sfx_teammate_ping,SFX,P1,OnPingPlaced,UI,Spatial,30m,2,0.96-1.04,300,2,0,Synth,Original/Self,Distinct high-clarity chirp cutting through voice chat
+sfx_ui_confirm,UI,P0,OnUIConfirm,UI,Local,0,1,0.98-1.02,40,2,0,Synth,Original/Self,Soft non-piercing click; never broadcast to peers
+sfx_ui_cancel,UI,P0,OnUICancel,UI,Local,0,1,0.98-1.02,40,2,0,Synth,Original/Self,Lower-pitch counterpart to confirm
+amb_room_tone,Ambience,P1,OnLevelLoaded,Ambience,Local,0,1,1.00-1.00,0,1,0,CC0 Loop,CC0 (Log URL),Very subtle seamless loop (-22 dB); zero mid-range drone
+mus_lobby_chill,Music,P1,OnLobbyEntered,Music,Local,0,1,1.00-1.00,0,1,0,CC0 / Procedural,CC0 (Log URL),Low default (-16 dB) to preserve Discord/voice headroom
+mus_panic_extract,Music,P1,OnExtractionStarted,Music,Local,0,1,1.00-1.00,0,1,0,Stem Layer,CC0 (Log URL),1.0s crossfade or percussion stem enable
+stinger_round_end,Music,P0,OnRoundEnded,Music,Local,0,2,1.00-1.00,0,1,-6,Synth / Pack,Original/Self,Short 1.5-2.5s win or comedic wipe punctuation

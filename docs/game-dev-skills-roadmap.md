@@ -17,7 +17,7 @@ A portable, engine-agnostic suite of Agent Skills for a **solo developer making 
   - `docs/game/balance.md` — Formulas, progression/difficulty curves, player-count scaling, and economy/RNG tables (`game-balance`)
   - `docs/game/levels.md` — Spatial metrics, pacing beat charts, ASCII blockouts, greybox test criteria, and co-op social geometry (`game-level-design`)
   - `docs/game/ui.md` — Screen flows, 3-tier HUD hierarchy, focus rules, accessibility, and fast multiplayer lobbies (`game-ui-ux`)
-  - `docs/game/audio-spec.md` — Prioritized SFX/music matrix, dynamic states, and spatial/comedic sound cues (`game-audio`, planned)
+  - `docs/game/audio-spec.md` — Prioritized SFX/music matrix, dynamic states, and spatial/comedic sound cues (`game-audio`)
 
 ---
 
@@ -63,14 +63,14 @@ Expands prototypes that have legs with real math, purposeful spaces, and clean p
 
 ---
 
-## Phase 3 — Vibes, Polish & Finishing *(Planned)*
+## Phase 3 — Vibes, Polish & Finishing *(In Progress)*
 
 Turns fun prototypes into memorable, shareable builds you actually finish and play with friends.
 
-- [ ] **`game-audio`** — *Sound Design Without a Sound Team* (`docs/game/audio-spec.md`)
+- [x] **`game-audio`** — *Sound Design Without a Sound Team* (`docs/game/audio-spec.md`)
   - Generates a prioritized SFX/music asset matrix, dynamic music state triggers, mix/ducking priorities, and solo-friendly procedural/placeholder audio workflows so prototypes aren't silent.
   - **Friend-slop coverage:** Proximity/spatial audio cues, comedic timing sounds (clatters, whiffs, alarms, panic tells), and keeping voice-chat headroom clean so SFX never drown out friends talking.
-  - **Planned extras:** `assets/audio-matrix-template.csv` and procedural/placeholder audio workflow notes.
+  - **Files:** [SKILL.md](../.agents/skills/game-audio/SKILL.md), [audio-matrix-template.csv](../.agents/skills/game-audio/assets/audio-matrix-template.csv), [audio-workflows.md](../.agents/skills/game-audio/references/audio-workflows.md)
 
 - [ ] **`game-narrative`** — *Barks, Lore & Branching Dialogue*
   - Writes punchy in-game text, item flavor, character barks, and structured branching dialogue graphs (JSON/Ink/Yarn-style) without bloated writing overhead.
